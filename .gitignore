@@ -41,3 +41,11 @@ Thumbs.db
 dataset_notes.md
 model_original.py
 failure_case_candidates/
+
+# Novelty evaluation outputs, predictions, and comparison artifacts
+/novelty/novelty_predictions/
+/novelty/report_images/
+/novelty/visual_comparisons/
+/novelty/*.png
+/novelty/evaluation/
+/novelty/*_eval*/
